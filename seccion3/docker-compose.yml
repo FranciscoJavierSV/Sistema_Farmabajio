@@ -1,0 +1,7 @@
+x-mongo: &mongo
+  image: mongo:4.4
+  command: ["mongod", "--replSet", "rs0", "--bind_ip_all"]
+services:
+  mongo1: *mongo
+  mongo2: *mongo
+  mongo3: *mongo
